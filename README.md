@@ -5,7 +5,7 @@
 - **Autor:** Nicolás Henault (`nehanult@fi.uba.ar` · Padrón: 112104)
 - **Institución:** Facultad de Ingeniería, Universidad de Buenos Aires (FIUBA) — Ingeniería Electrónica
 - **Fecha:** Junio 2026
-- **Informe completo:** [paper/Procesamiento_estadistico_de_senales.pdf](paper/Procesamiento_estadistico_de_senales.pdf)
+- **Informe completo:** [informe/Procesamiento_estadistico_de_senales.pdf](informe/Procesamiento_estadistico_de_senales.pdf)
 
 ---
 
@@ -104,7 +104,7 @@ $$P_{\text{Fano}} \le P_{\text{Bayes}} \le P_{\text{empírico}}$$
 
 ```text
 procesamiento-estadistico-de-senales/
-├── paper/
+├── informe/
 │   └── Procesamiento_estadistico_de_senales.pdf
 ├── src/
 │   ├── 01_filtros_adaptativos_lms_rls.py
