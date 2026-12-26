@@ -95,7 +95,7 @@ $$P_{\text{Fano}} \le P_{\text{Bayes}} \le P_{\text{empírico}}$$
 - **Configuración:** Red cuadrada de 16 × 16 espines con condiciones periódicas de contorno (topología toroidal), acoplamiento ferromagnético J = 1.0, 1.000 pasos de Monte Carlo de termalización y 1.000 pasos de medición por temperatura en un barrido lineal de 35 puntos en T ∈ [1.5, 3.2].
 - **Magnitudes medidas:**
   - Magnetización media absoluta: $\langle |M| \rangle$.
-  - Susceptibilidad magnética: $\chi = \operatorname{Var}(|M|) / T$.
+  - Susceptibilidad magnética: $\chi = \mathrm{Var}(|M|) / T$.
 - **Resultados:** El barrido térmico identifica un pico de susceptibilidad de χ = 0.0268 en **$T_c = 2.350$**, consistente con la solución exacta de Onsager ($T_c = 2 / \ln(1 + \sqrt{2}) \approx 2.269$), con un error relativo aproximado de 3.5% atribuible a efectos de tamaño finito de la grilla 16 × 16.
 
 ---
